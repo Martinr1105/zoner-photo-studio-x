@@ -75,3 +75,4 @@ Yes, existing schedules carry over. Check Catalog > Backup Catalog after the fir
 Zoner Photo Studio X is a product of Zoner Software. Windows is a trademark of Microsoft Corporation. Camera and lens names are trademarks of their respective manufacturers. Feature availability and file format support may vary by release and license tier.
 
 <!-- m:0b74c0f468 -->
+
